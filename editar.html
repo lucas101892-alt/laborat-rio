@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Editar Mensagens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-body">
+  <div class="home-container small-page">
+    <a href="index.html" class="back-link">← Voltar</a>
+    <h1>Editar Mensagens</h1>
+    <p>
+      Este recurso permite que o usuário edite suas próprias mensagens após o envio.
+    </p>
+    <ul>
+      <li>No Chat, cada mensagem do próprio usuário tem um botão <strong>Editar</strong>.</li>
+      <li>Ao clicar, é aberto um <code>prompt()</code> para alterar o texto.</li>
+      <li>O frontend envia um <code>PUT /messages/:id</code> para o servidor Node.js.</li>
+      <li>Depois, um evento <code>edit_message</code> via Socket.io atualiza a mensagem na tela do outro usuário.</li>
+    </ul>
+    <a href="chat.html" class="card-button">Testar no Chat</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "chat-node-full",
+  "version": "1.0.0",
+  "main": "server.js",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.0",
+    "socket.io": "^4.7.2",
+    "mysql2": "^3.9.0"
+  }
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Excluir Mensagens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-body">
+  <div class="home-container small-page">
+    <a href="index.html" class="back-link">← Voltar</a>
+    <h1>Excluir Mensagens</h1>
+    <p>
+      Este recurso permite remover mensagens que o usuário não deseja mais manter no histórico.
+    </p>
+    <ul>
+      <li>No Chat, cada mensagem do próprio usuário tem um botão <strong>Excluir</strong>.</li>
+      <li>Ao confirmar, o frontend chama <code>DELETE /messages/:id</code> no servidor.</li>
+      <li>A mensagem some da tela local e um evento <code>delete_message</code> via Socket.io remove também na tela do outro usuário.</li>
+    </ul>
+    <a href="chat.html" class="card-button">Testar no Chat</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="index.html" class="back-link">← Voltar para início</a>
+
+  <div class="chat-container">
+    <h1>Chat</h1>
+
+    <div class="user-info">
+      <label>Seu ID:</label>
+      <input type="number" id="me" value="1">
+      <label>ID do contato:</label>
+      <input type="number" id="other" value="2">
+      <button id="btnConnect">Conectar</button>
+      <button id="btnLoad">Carregar histórico</button>
+    </div>
+
+    <div id="messages" class="messages"></div>
+
+    <form id="form">
+      <input id="input" autocomplete="off" placeholder="Digite sua mensagem..." />
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

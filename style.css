@@ -1,0 +1,218 @@
+/* ====== ESTILO GERAL DA HOME ====== */
+
+.home-body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+}
+
+.home-container {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 0 20px 40px 20px;
+}
+
+.home-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.home-subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.top-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1 1 280px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.card-icon {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  margin: 0 0 8px 0;
+}
+
+.card-text {
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.card-button {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  background: #0d6efd;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card-button:hover {
+  background: #0b5ed7;
+}
+
+.card-button-secondary {
+  background: #6c757d;
+}
+
+.card-button-secondary:hover {
+  background: #5c636a;
+}
+
+.section-title {
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+/* cards dos recursos */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.feature-card {
+  display: block;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px 18px;
+  text-decoration: none;
+  color: #222;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.feature-card h3 {
+  margin: 0 0 6px 0;
+}
+
+.feature-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.feature-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+.feature-enviar { background: #e7f7e7; }
+.feature-historico { background: #fff7da; }
+.feature-editar { background: #fbe6ff; }
+.feature-excluir { background: #ffe1e1; }
+
+.back-link {
+  margin: 10px 20px;
+  display: inline-block;
+  text-decoration: none;
+  color: #0d6efd;
+}
+
+/* páginas internas simples */
+
+.small-page {
+  max-width: 700px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.users-table th,
+.users-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+/* ====== ESTILO DO CHAT ====== */
+
+body:not(.home-body) {
+  font-family: Arial, sans-serif;
+  background: #f1f1f1;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.chat-container {
+  width: 450px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.user-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.user-info input {
+  width: 60px;
+}
+
+.messages {
+  height: 300px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  background: #fafafa;
+}
+
+.message {
+  margin-bottom: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.message.me {
+  background: #d1ffd1;
+  text-align: right;
+}
+
+.message.other {
+  background: #e4e4ff;
+}
+
+.message .btn-edit,
+.message .btn-delete {
+  margin-left: 5px;
+  font-size: 11px;
+}
+
+#form {
+  display: flex;
+  gap: 5px;
+}
+
+#input {
+  flex: 1;
+  padding: 6px;
+}
